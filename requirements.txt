@@ -1,0 +1,14 @@
+flask
+rembg[cpu]
+Pillow
+transformers
+torch
+numpy
+numpy-stl
+scipy
+omegaconf
+einops
+trimesh
+xatlas
+moderngl
+huggingface-hub
